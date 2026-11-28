@@ -423,3 +423,17 @@ h2[id] { scroll-margin-top: 1.5rem; }
   border-radius: 3px; padding: .1rem .45rem;
 }
 .jump a:hover, .jump a:focus-visible { background: var(--teal); color: var(--bg); border-color: var(--teal); }
+
+/* recent reads */
+.books { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: .9rem; margin: 1rem 0; }
+.book {
+  display: flex; gap: 1rem; align-items: flex-start;
+  padding: .9rem; border: 1px solid var(--eagle); border-radius: 6px;
+  background: rgba(47,214,200,.03);
+}
+.book img { flex: none; width: 96px; height: auto; border-radius: 3px; filter: none; box-shadow: 0 0 0 1px var(--eagle), 0 4px 14px rgba(0,0,0,.5); }
+.book .title { display: block; font: 400 1.5rem/1.1 "VT323", monospace; color: var(--teal); text-shadow: 0 0 8px rgba(47,214,200,.35); }
+.book .author { display: block; margin-top: .2rem; font-size: 13px; color: var(--eagle-light); font-style: italic; }
+.book .buy { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0 0; }
+.book .buy a { font-size: 12px; padding: .15rem .5rem; border: 1px solid var(--eagle-light); border-radius: 3px; color: var(--text); }
+.book .buy a:hover { background: var(--teal); color: var(--bg); border-color: var(--teal); }
