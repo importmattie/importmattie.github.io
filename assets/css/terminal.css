@@ -354,3 +354,21 @@ footer {
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
 .redacted:hover, .redacted:focus { background: transparent; color: var(--pink); outline: none; }
+
+/* sports loyalties */
+.loyalties { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: .9rem; margin: 1rem 0 .6rem; }
+.league {
+  padding: .8rem 1rem .4rem;
+  border: 1px solid var(--eagle); border-radius: 6px;
+  background: rgba(47,214,200,.03);
+}
+.league .sport {
+  display: block; margin-bottom: .2rem;
+  font: 400 1.6rem/1.1 "VT323", monospace; color: var(--teal);
+  text-shadow: 0 0 8px rgba(47,214,200,.4);
+}
+.league ul { margin: .3rem 0; }
+.league li { margin: .45rem 0; }
+.league li b { color: var(--text); font-weight: 600; }
+.note { display: inline; color: var(--eagle-light); font-size: 13px; font-style: italic; }
+.league .note { display: block; }
