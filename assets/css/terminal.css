@@ -398,9 +398,9 @@ footer {
 @media (prefers-reduced-motion: reduce) { .interview .buffer { animation: none; } }
 details.interview > summary { cursor: pointer; list-style: none; margin-bottom: 0; }
 details.interview > summary::-webkit-details-marker { display: none; }
-details.interview > summary::before { content: "▸ "; color: var(--teal); }
-details.interview[open] > summary::before { content: "▾ "; }
-details.interview > summary::after { content: ""; }
+details.interview > summary.label::before { content: "▸ "; color: var(--teal); }
+details.interview[open] > summary.label::before { content: "▾ "; }
+details.interview > summary.label::after { content: ""; }
 details.interview[open] > summary { margin-bottom: .4rem; }
 details.interview[open] > summary .hint { display: none; }
 details.interview .hint { font: italic 12px "IBM Plex Mono", monospace; letter-spacing: 0; text-transform: none; color: var(--eagle-light); opacity: .8; }
