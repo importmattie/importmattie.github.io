@@ -392,3 +392,7 @@ footer {
 .interview .a a { color: var(--pink); border-bottom: 1px dotted var(--pink-dim); }
 .interview .a a:hover { background: var(--teal); color: var(--bg); }
 .interview .q + .a + .q { margin-top: .8rem; }
+.interview .confused { opacity: .75; }
+.interview .confused em { font-style: italic; }
+.interview .buffer { color: var(--eagle-light); font-size: 12px; animation: blink 1.1s steps(1) infinite; }
+@media (prefers-reduced-motion: reduce) { .interview .buffer { animation: none; } }
