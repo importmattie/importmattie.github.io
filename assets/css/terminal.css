@@ -385,3 +385,7 @@ footer {
 
 .countdown .cd { color: var(--teal); font-style: normal; font-variant-numeric: tabular-nums; text-shadow: 0 0 6px rgba(47,214,200,.4); }
 .countdown .est { font-size: 11px; }
+
+.gobirds { font: 400 1.25em/1 "VT323", monospace; font-style: normal; letter-spacing: .06em; color: var(--teal); text-shadow: 0 0 8px rgba(47,214,200,.5); }
+.caption a { color: var(--eagle-light); border-bottom: 1px dotted var(--eagle-light); }
+.caption a:hover { background: var(--teal); color: var(--bg); }
