@@ -1,0 +1,5 @@
+title: Mattie, at home
+description: Mattie Niznik's at-home corner of the internet, written up by Claude
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
