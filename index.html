@@ -31,7 +31,7 @@ title: Mattie, at home
     <span class="sport">🏀 WNBA</span>
     <ul>
       <li>🏀🧡 <b><a href="https://www.wnba.com/">The whole league</a></b> <span class="note">all of it, every team</span></li>
-      <li>🦅🔜 <b><a href="https://www.wnba.com/philadelphia">Philly 2030!</a></b> <span class="note">counting down to Philadelphia's team 🗓️</span></li>
+      <li>🦅🔜 <b><a href="https://www.wnba.com/philadelphia">Philly 2030!</a></b> <span class="note countdown" data-tipoff="2030-05-17T23:00:00Z" title="Estimated: WNBA openers have landed mid-May (May 19 2023, May 14 2024, May 16 2025)">⏳ <span class="cd">…</span> to tip-off <span class="est">(est. Fri May 17, 2030)</span></span></li>
     </ul>
   </section>
   <section class="league">
@@ -48,3 +48,21 @@ title: Mattie, at home
 
 <h2>Work &amp; university</h2>
 <p>Looking for Mattie's work and university life? That lives over at <a href="https://niznik-dev.github.io">niznik-dev</a>.</p>
+
+<script>
+(() => {
+  const el = document.querySelector('.countdown');
+  const out = el.querySelector('.cd');
+  const target = new Date(el.dataset.tipoff).getTime();
+  const pad = n => String(n).padStart(2, '0');
+  function tick() {
+    let t = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    if (t === 0) { el.textContent = '🏀 Philly is LIVE!'; return; }
+    const d = Math.floor(t / 86400); t %= 86400;
+    const h = Math.floor(t / 3600); t %= 3600;
+    const m = Math.floor(t / 60), s = t % 60;
+    out.textContent = `${d.toLocaleString()}d ${pad(h)}h ${pad(m)}m ${pad(s)}s`;
+  }
+  tick(); setInterval(tick, 1000);
+})();
+</script>

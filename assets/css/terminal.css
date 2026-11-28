@@ -382,3 +382,6 @@ footer {
   color: var(--eagle-light);
 }
 .caption::before { content: "↳ "; color: var(--teal); font-style: normal; }
+
+.countdown .cd { color: var(--teal); font-style: normal; font-variant-numeric: tabular-nums; text-shadow: 0 0 6px rgba(47,214,200,.4); }
+.countdown .est { font-size: 11px; }
