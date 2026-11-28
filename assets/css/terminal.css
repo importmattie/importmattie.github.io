@@ -373,3 +373,12 @@ footer {
 .league li b { color: var(--text); font-weight: 600; }
 .note { display: inline; color: var(--eagle-light); font-size: 13px; font-style: italic; }
 .league .note { display: block; }
+
+.league li b a { color: var(--text); border-bottom: 1px dotted var(--eagle-light); }
+.league li b a:hover { background: var(--teal); color: var(--bg); }
+.caption {
+  display: block; margin-top: .15rem;
+  font-size: 11.5px; line-height: 1.4; font-style: italic;
+  color: var(--eagle-light);
+}
+.caption::before { content: "↳ "; color: var(--teal); font-style: normal; }
