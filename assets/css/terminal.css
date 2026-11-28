@@ -437,3 +437,5 @@ h2[id] { scroll-margin-top: 1.5rem; }
 .book .buy { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0 0; }
 .book .buy a { font-size: 12px; padding: .15rem .5rem; border: 1px solid var(--eagle-light); border-radius: 3px; color: var(--text); }
 .book .buy a:hover { background: var(--teal); color: var(--bg); border-color: var(--teal); }
+.book .author a { color: var(--eagle-light); border-bottom: 1px dotted var(--eagle-light); }
+.book .author a:hover { background: var(--teal); color: var(--bg); }
