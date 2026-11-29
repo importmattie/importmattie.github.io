@@ -267,8 +267,40 @@ footer {
   95% { transform: translateX(3px); clip-path: inset(35% 0 35% 0); }
   96% { transform: none; clip-path: none; text-shadow: none; }
 }
+/* SEGA-style name card, mirrors the credits card */
+.logo-card {
+  position: fixed; top: 1.4rem; left: 1.4rem; z-index: 20;
+  padding: .85rem 1rem;
+}
+.logo-card img { display: block; width: 200px; height: auto; filter: none; }
+/* glisten: a highlight sweeps across the letters only (masked to the logo shape) */
+/* TV fuzz: script-drawn static on a low-res canvas, scaled up so the grain is chunky */
+.logo-card .fuzz {
+  position: absolute; inset: .35rem .5rem; z-index: 2; pointer-events: none;
+  width: calc(100% - 1rem); height: calc(100% - .7rem);
+  border-radius: 6px; image-rendering: pixelated;
+  opacity: 0;
+}
+.logo-card.fuzzing .fuzz { opacity: .95; }
+.logo-card.fuzzing img { filter: grayscale(.8) brightness(1.4); }
+.logo-card .shine {
+  position: absolute; inset: .85rem 1rem; pointer-events: none;
+  -webkit-mask: url("../mattie-logo.svg") center / contain no-repeat;
+          mask: url("../mattie-logo.svg") center / contain no-repeat;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,.9) 50%, transparent 60%);
+  background-size: 300% 100%; background-position: 150% 0;
+  mix-blend-mode: screen;
+  animation: glisten 4.5s ease-in-out infinite;
+}
+@keyframes glisten {
+  0%   { background-position: 150% 0; }
+  35%  { background-position: -50% 0; }
+  100% { background-position: -50% 0; }
+}
+@media (prefers-reduced-motion: reduce) { .logo-card .shine { animation: none; } .logo-card .fuzz { display: none; } }
 @media (max-width: 1260px) {
-  .bubble { position: relative; top: 0; right: 0; margin: 0 auto 1.2rem; width: fit-content; }
+  .corners { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .8rem; margin: 0 auto 1.2rem; max-width: 780px; }
+  .bubble, .logo-card { position: relative; top: 0; right: 0; left: 0; margin: 0; width: fit-content; }
 }
 @media (prefers-reduced-motion: reduce) { .bubble { animation: none; } }
 
